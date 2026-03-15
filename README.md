@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi, I'm Julia 👋
 
-<!--
-**JuliaAme/JuliaAme** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Frontend / Fullstack Developer
 
-Here are some ideas to get you started:
+Stack:
+JavaScript
+React
+Node.js
+PostgreSQL
+HTML / CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects:
+- SPA application on React
+- Fullstack project with Node.js API
+
+Currently looking for a Junior Frontend position
